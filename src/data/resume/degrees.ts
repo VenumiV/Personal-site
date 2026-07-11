@@ -7,16 +7,24 @@ export interface Degree {
 
 const degrees: Degree[] = [
   {
-    school: 'Stanford University',
-    degree: 'M.S. Computational and Mathematical Engineering (ICME)',
-    link: 'https://stanford.edu',
-    year: 2016,
+    school: 'University of Sri Jayawardenapura',
+    degree: 'BCom. (Hons) in Software Engineering',
+    link: 'https://www.sjp.ac.lk',
+    year: 2027,
   },
   {
-    school: 'University at Buffalo',
-    degree: 'B.S. Electrical Engineering, Computer Engineering',
-    link: 'https://buffalo.edu',
-    year: 2012,
+    school: 'Chartered Institute of Management Accountants (CIMA)',
+    degree:
+      'CGMA Management Level Candidate — Foundational Level Completed, Passed CIMA Operational Case Study (OCS)',
+    link: 'https://www.cimaglobal.com',
+    year: 2027,
+  },
+  {
+    school: 'Maliyadeva Balika Vidyalaya',
+    degree:
+      'GCE Advanced Level, Physical Science (3Bs) & GCE Ordinary Level',
+    link: 'https://en.wikipedia.org/wiki/Maliyadeva_College',
+    year: 2021,
   },
 ];
 

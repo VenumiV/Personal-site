@@ -29,7 +29,7 @@ describe('EmailLink', () => {
   it('renders the email domain', () => {
     render(<EmailLink />);
 
-    expect(screen.getByText('@mldangelo.com')).toBeInTheDocument();
+    expect(screen.getByText('@gmail.com')).toBeInTheDocument();
   });
 
   it('renders as a link element', () => {
@@ -47,9 +47,9 @@ describe('EmailLink', () => {
       await Promise.resolve();
     });
 
-    // Initial state shows 'hi' as default (accessibility: never show empty)
+    // Initial state shows 'venumivonara' as default (accessibility: never show empty)
     const prefix = document.querySelector('.contact-email-prefix');
-    expect(prefix?.textContent).toBe('hi');
+    expect(prefix?.textContent).toBe('venumivonara');
 
     // Advance through multiple messages to verify animation works
     // Each message takes ~50 chars + 50 hold ticks at 50ms each
@@ -57,7 +57,7 @@ describe('EmailLink', () => {
       vi.advanceTimersByTime(10000); // Advance 10 seconds
     });
 
-    // Animation should have progressed beyond 'hi'
+    // Animation should have progressed beyond 'venumivonara'
     // The component continues to animate through messages
     expect(prefix).toBeInTheDocument();
   });
@@ -124,18 +124,17 @@ describe('EmailLink', () => {
 
     // Advance time to get a valid email prefix
     act(() => {
-      vi.advanceTimersByTime(150); // Type out 'hi'
+      vi.advanceTimersByTime(150); // Type out 'venumivonara'
     });
 
     const link = screen.getByRole('link');
-    expect(link.getAttribute('href')).toBe('mailto:hi@mldangelo.com');
+    expect(link.getAttribute('href')).toBe('mailto:venumivonara@gmail.com');
   });
 
   it('has invalid class when email prefix is invalid', async () => {
     render(<EmailLink />);
 
     // Run through messages until we hit an invalid one
-    // "but not this :(  " contains invalid characters
     act(() => {
       vi.advanceTimersByTime(50 * 200); // Advance through several messages
     });

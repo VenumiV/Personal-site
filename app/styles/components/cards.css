@@ -151,8 +151,20 @@
 .project-card-desc {
   font-size: var(--text-base);
   color: var(--color-fg);
-  margin-bottom: 1.25rem;
+  margin-bottom: 1rem;
   line-height: var(--leading-normal);
+}
+
+.project-card-highlights {
+  margin: 0 0 1.25rem 1.25rem;
+  padding: 0;
+  font-size: var(--text-sm);
+  color: var(--color-fg);
+  line-height: var(--leading-normal);
+}
+
+.project-card-highlights li {
+  margin-bottom: 0.5rem;
 }
 
 .project-card-tech {

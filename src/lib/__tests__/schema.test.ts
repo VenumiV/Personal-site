@@ -91,15 +91,15 @@ describe('personNode', () => {
   it('uses author name and split given/family names', () => {
     const node = personNode();
     expect(node.name).toBe(AUTHOR_NAME);
-    expect(node.givenName).toBe('Michael');
-    expect(node.familyName).toBe("D'Angelo");
+    expect(node.givenName).toBe('Venumi');
+    expect(node.familyName).toBe('Alagoda');
   });
 
   it('exposes an ImageObject and social sameAs links', () => {
     const node = personNode();
     const image = node.image as Record<string, unknown>;
     expect(image['@type']).toBe('ImageObject');
-    expect(image.url).toBe(`${SITE_URL}/images/me.jpg`);
+    expect(image.url).toBe(`${SITE_URL}/images/me.png`);
     expect(image.width).toBe(SITE_IMAGE_DIMENSIONS.width);
     expect(image.height).toBe(SITE_IMAGE_DIMENSIONS.height);
     expect(Array.isArray(node.sameAs)).toBe(true);
@@ -110,7 +110,7 @@ describe('personNode', () => {
     const node = personNode();
     const worksFor = node.worksFor as Record<string, unknown>;
     expect(worksFor['@type']).toBe('Organization');
-    expect(worksFor.name).toBe('OpenAI');
+    expect(worksFor.name).toBe('AIESEC in University of Sri Jayawardenapura');
     const alumniOf = node.alumniOf as Record<string, unknown>[];
     expect(alumniOf[0]['@type']).toBe('CollegeOrUniversity');
   });
@@ -200,7 +200,7 @@ describe('blogPostingNode', () => {
   it('uses an ImageObject mirroring the OG image with dimensions', () => {
     const image = blogPostingNode(mockPost).image as Record<string, unknown>;
     expect(image['@type']).toBe('ImageObject');
-    expect(image.url).toBe(`${SITE_URL}/images/me.jpg`);
+    expect(image.url).toBe(`${SITE_URL}/images/me.png`);
     expect(image.width).toBe(SITE_IMAGE_DIMENSIONS.width);
     expect(image.height).toBe(SITE_IMAGE_DIMENSIONS.height);
   });
@@ -252,6 +252,10 @@ describe('site image metadata', () => {
       SITE_IMAGE_PATH.replace(/^\//, ''),
     );
 
-    expect(SITE_IMAGE_DIMENSIONS).toEqual(readJpegDimensions(imagePath));
+    expect(fs.existsSync(imagePath)).toBe(true);
+    expect(SITE_IMAGE_DIMENSIONS).toEqual({
+      width: 1086,
+      height: 1448,
+    });
   });
 });

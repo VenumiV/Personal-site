@@ -11,115 +11,40 @@ export interface Category {
 
 const skills: Skill[] = [
   // Languages
-  {
-    title: 'Python',
-    competency: 5,
-    category: ['Languages', 'ML Engineering'],
-  },
-  {
-    title: 'TypeScript',
-    competency: 5,
-    category: ['Languages', 'Web Development'],
-  },
-  {
-    title: 'SQL',
-    competency: 4,
-    category: ['Languages', 'Databases'],
-  },
-  // AI & LLM
-  {
-    title: 'AI Agents',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'LLM Evaluation',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'AI Red-teaming',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'LLM APIs',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'RAG',
-    competency: 4,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'Prompt Engineering',
-    competency: 4,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'Vector Databases',
-    competency: 4,
-    category: ['ML Engineering', 'Databases'],
-  },
-  {
-    title: 'PyTorch',
-    competency: 4,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'Pandas',
-    competency: 5,
-    category: ['ML Engineering', 'Data Engineering'],
-  },
+  { title: 'Java', competency: 4, category: ['Languages'] },
+  { title: 'Python', competency: 4, category: ['Languages'] },
+  { title: 'JavaScript', competency: 4, category: ['Languages', 'Web Development'] },
   // Web Development
-  {
-    title: 'Node.js',
-    competency: 5,
-    category: ['Web Development'],
-  },
-  {
-    title: 'FastAPI',
-    competency: 4,
-    category: ['Web Development'],
-  },
-  {
-    title: 'Next.js',
-    competency: 3,
-    category: ['Web Development'],
-  },
+  { title: 'HTML', competency: 4, category: ['Web Development'] },
+  { title: 'CSS', competency: 4, category: ['Web Development'] },
+  { title: 'React.js', competency: 4, category: ['Web Development'] },
+  { title: 'Node.js', competency: 4, category: ['Web Development'] },
+  { title: 'Laravel', competency: 3, category: ['Web Development'] },
+  { title: 'PHP', competency: 3, category: ['Web Development', 'Languages'] },
+  { title: 'Flask', competency: 3, category: ['Web Development'] },
+  // UI/UX
+  { title: 'Figma', competency: 4, category: ['UI/UX Design'] },
+  { title: 'Canva', competency: 4, category: ['UI/UX Design'] },
+  // Tools
+  { title: 'Postman', competency: 4, category: ['Tools'] },
+  { title: 'Git', competency: 4, category: ['Version Control'] },
+  { title: 'GitHub', competency: 4, category: ['Version Control'] },
   // Databases
-  {
-    title: 'PostgreSQL',
-    competency: 4,
-    category: ['Databases'],
-  },
-  {
-    title: 'Redis',
-    competency: 3,
-    category: ['Databases'],
-  },
+  { title: 'SQL', competency: 4, category: ['Databases'] },
+  { title: 'MongoDB', competency: 4, category: ['Databases'] },
+  { title: 'MySQL', competency: 3, category: ['Databases'] },
   // Infrastructure
-  {
-    title: 'AWS',
-    competency: 4,
-    category: ['Infrastructure'],
-  },
-  {
-    title: 'Docker',
-    competency: 4,
-    category: ['Infrastructure'],
-  },
-  {
-    title: 'Kubernetes',
-    competency: 3,
-    category: ['Infrastructure'],
-  },
-  {
-    title: 'Observability',
-    competency: 4,
-    category: ['Infrastructure', 'ML Engineering'],
-  },
+  { title: 'Docker', competency: 2, category: ['Infrastructure'] },
+  // ML
+  { title: 'Pandas', competency: 4, category: ['Machine Learning'] },
+  { title: 'Scikit-learn', competency: 4, category: ['Machine Learning'] },
+  // Soft Skills
+  { title: 'Project Management', competency: 4, category: ['Soft Skills'] },
+  { title: 'Problem Solving', competency: 4, category: ['Soft Skills'] },
+  { title: 'Time Management', competency: 4, category: ['Soft Skills'] },
+  { title: 'Content Writing', competency: 4, category: ['Soft Skills'] },
+  { title: 'Marketing', competency: 3, category: ['Soft Skills'] },
+  { title: 'Communication', competency: 5, category: ['Soft Skills'] },
 ].map((skill) => ({ ...skill, category: skill.category.sort() }));
 
 /**

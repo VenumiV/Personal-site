@@ -34,13 +34,13 @@ describe('personal stats data', () => {
     expect(ageStat!.value).toBeDefined();
   });
 
-  it('has a countries visited stat', () => {
-    const countriesStat = data.find((s) => s.key === 'countries');
+  it('has a phone stat', () => {
+    const phoneStat = data.find((s) => s.key === 'phone');
 
-    expect(countriesStat).toBeDefined();
-    expect(countriesStat!.label).toBe('Countries visited');
-    expect(countriesStat!.value).toBe(53);
-    expect(countriesStat!.link).toContain('google.com/maps');
+    expect(phoneStat).toBeDefined();
+    expect(phoneStat!.label).toBe('Phone');
+    expect(phoneStat!.value).toBe('+94 774490501');
+    expect(phoneStat!.link).toBe('tel:+94774490501');
   });
 
   it('has a current location stat', () => {
@@ -48,7 +48,7 @@ describe('personal stats data', () => {
 
     expect(locationStat).toBeDefined();
     expect(locationStat!.label).toBe('Current city');
-    expect(locationStat!.value).toBe('New York, NY');
+    expect(locationStat!.value).toBe('Colombo, Sri Lanka');
   });
 
   it('Age component renders and updates', () => {

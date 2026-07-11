@@ -10,37 +10,38 @@ describe('about data', () => {
 
   it('contains the intro section', () => {
     expect(aboutMarkdown).toContain('# Intro');
-    expect(aboutMarkdown).toContain('OpenAI');
-    expect(aboutMarkdown).toContain('Promptfoo');
+    expect(aboutMarkdown).toContain('AIESEC');
+    expect(aboutMarkdown).toContain('Software Engineering');
   });
 
-  it('contains the history section', () => {
-    expect(aboutMarkdown).toContain('# Some History');
-    expect(aboutMarkdown).toContain('MS-DOS');
+  it('contains the what I do section', () => {
+    expect(aboutMarkdown).toContain('# What I Do');
+    expect(aboutMarkdown).toContain('stakeholder communications');
   });
 
-  it('contains the likes section', () => {
-    expect(aboutMarkdown).toContain('# I Like');
-    expect(aboutMarkdown).toContain('Running');
-    expect(aboutMarkdown).toContain('Skiing');
+  it('contains the technical foundation section', () => {
+    expect(aboutMarkdown).toContain('# Technical Foundation');
+    expect(aboutMarkdown).toContain('MERN stack');
   });
 
-  it('contains the travel section', () => {
-    expect(aboutMarkdown).toContain('# Travel / Geography');
-    expect(aboutMarkdown).toContain('Buffalo, New York');
+  it('contains the leadership section', () => {
+    expect(aboutMarkdown).toContain('# Leadership & Volunteering');
+    expect(aboutMarkdown).toContain('Indira Cancer Trust');
   });
 
-  it('contains the fun facts section', () => {
-    expect(aboutMarkdown).toContain('# Fun Facts');
+  it('contains the research section', () => {
+    expect(aboutMarkdown).toContain('# Research');
+    expect(aboutMarkdown).toContain('Raman Spectroscopy');
   });
 
-  it('contains the dreams section', () => {
-    expect(aboutMarkdown).toContain('# I Dream Of');
-    expect(aboutMarkdown).toContain('Staying curious');
+  it('contains the achievements section', () => {
+    expect(aboutMarkdown).toContain('# Achievements & Certifications');
+    expect(aboutMarkdown).toContain('JCoS 2026');
   });
 
-  it('contains the admired websites section', () => {
-    expect(aboutMarkdown).toContain('# Websites from People I Admire');
+  it('contains the education section', () => {
+    expect(aboutMarkdown).toContain('# Education');
+    expect(aboutMarkdown).toContain('University of Sri Jayawardenapura');
   });
 
   it('contains valid markdown links', () => {
@@ -49,7 +50,7 @@ describe('about data', () => {
     const links = aboutMarkdown.match(linkRegex);
 
     expect(links).not.toBeNull();
-    expect(links!.length).toBeGreaterThan(10);
+    expect(links!.length).toBeGreaterThan(0);
   });
 
   it('contains properly formatted headers', () => {

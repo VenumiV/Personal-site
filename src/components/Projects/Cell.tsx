@@ -9,7 +9,8 @@ interface CellProps {
 }
 
 export default function Cell({ data }: CellProps) {
-  const { title, subtitle, link, image, date, desc, tech, featured } = data;
+  const { title, subtitle, link, image, date, desc, tech, featured, highlights } =
+    data;
 
   const hasLink = Boolean(link);
 
@@ -32,6 +33,14 @@ export default function Cell({ data }: CellProps) {
         </header>
 
         <p className="project-card-desc">{desc}</p>
+
+        {highlights && highlights.length > 0 && (
+          <ul className="project-card-highlights">
+            {highlights.map((point) => (
+              <li key={point}>{point}</li>
+            ))}
+          </ul>
+        )}
 
         {tech && tech.length > 0 && (
           <div className="project-card-tech">
